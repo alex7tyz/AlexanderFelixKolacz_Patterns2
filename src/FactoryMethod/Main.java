@@ -1,3 +1,5 @@
+package FactoryMethod;
+
 public class Main {
     public static void main(String[] args) {
         String mensagem = "Bem-vindo ao sistema!";

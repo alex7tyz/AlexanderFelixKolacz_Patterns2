@@ -1,4 +1,11 @@
 package Decorator;
 
-public class SmsDecorator {
+public class SmsDecorator extends NotifierDecorator {
+    public SmsDecorator(Notifier wrappee) {
+        super(wrappee);
+    }
+    public void send(String message) {
+        wrappee.send(message);
+        System.out.println("Enviando SMS: " + message);
+    }
 }
